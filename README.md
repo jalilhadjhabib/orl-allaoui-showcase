@@ -29,6 +29,7 @@ Patients come with a question, not a specialty name. The site answers in the fir
 <p align="center">
   <img src="assets/screens/orl-practice-mobile.webp" width="30%" alt="The doctor and the clinic on a phone">
   <img src="assets/screens/orl-hours-mobile.webp" width="30%" alt="Opening hours on a phone">
+  <img src="assets/screens/orl-directions-mobile.webp" width="30%" alt="Map and entrance of the clinic on a phone">
 </p>
 
 <sub>The photos show the real clinic. The website is in French.</sub>
